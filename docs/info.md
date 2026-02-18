@@ -1,0 +1,1 @@
+//tsup -- convert your TypeScript code → publishable JavaScript library 
